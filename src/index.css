@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+.badge{
+    width: 23px;
+    height: 23px;
+    border-radius: 50%;
+    background: #c7c9c9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-weight: 600; 
+    font-size: 0.9rem; 
+}
+.completed {
+  text-decoration: line-through;
+
+}
+
+.completed {
+  opacity: 80%;
+}
